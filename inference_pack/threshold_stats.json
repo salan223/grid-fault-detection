@@ -1,0 +1,27 @@
+{
+  "overall_accuracy_no_gate": 0.9808,
+  "0.6": {
+    "threshold": 0.6,
+    "total": 625,
+    "accepted": 583,
+    "review": 42,
+    "accepted_fraction": 0.9328,
+    "accuracy_on_accepted_only": 0.9914236706689536
+  },
+  "0.75": {
+    "threshold": 0.75,
+    "total": 625,
+    "accepted": 529,
+    "review": 96,
+    "accepted_fraction": 0.8464,
+    "accuracy_on_accepted_only": 1.0
+  },
+  "0.9": {
+    "threshold": 0.9,
+    "total": 625,
+    "accepted": 409,
+    "review": 216,
+    "accepted_fraction": 0.6544,
+    "accuracy_on_accepted_only": 1.0
+  }
+}

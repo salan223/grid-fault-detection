@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+         ABC      0.984     1.000     0.992       125
+      LLG_AB      0.984     0.984     0.984       125
+       LL_AB      0.983     0.928     0.955       125
+      NORMAL      0.954     1.000     0.977       125
+       SLG_A      1.000     0.992     0.996       125
+
+    accuracy                          0.981       625
+   macro avg      0.981     0.981     0.981       625
+weighted avg      0.981     0.981     0.981       625

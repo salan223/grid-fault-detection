@@ -1,0 +1,28 @@
+{
+  "accuracy": 0.9808,
+  "macro_avg_f1": 0.980668487618906,
+  "weighted_avg_f1": 0.980668487618906,
+  "per_class_recall": {
+    "NORMAL": 1.0,
+    "SLG_A": 0.992,
+    "LL_AB": 0.928,
+    "LLG_AB": 0.984,
+    "ABC": 1.0
+  },
+  "per_class_precision": {
+    "NORMAL": 0.9541984732824428,
+    "SLG_A": 1.0,
+    "LL_AB": 0.9830508474576272,
+    "LLG_AB": 0.984,
+    "ABC": 0.984251968503937
+  },
+  "test_samples": 625,
+  "train_samples": 1875,
+  "classes": [
+    "NORMAL",
+    "SLG_A",
+    "LL_AB",
+    "LLG_AB",
+    "ABC"
+  ]
+}
